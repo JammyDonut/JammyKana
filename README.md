@@ -3,8 +3,7 @@
 Android app (Kotlin + Jetpack Compose) for self-testing hiragana and katakana writing.
 
 ## Run it
-1. Open this folder in Android Studio (Koala or newer; JDK 17).
-2. Let Gradle sync, then press Run on a device or emulator (Android 8.0+).
+- Install the included APK
 
 ## How it works
 - Home: pick Hiragana or Katakana. Past first-pass scores (date + %) are listed per script.
